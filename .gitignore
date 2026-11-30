@@ -1,0 +1,23 @@
+# Build outputs
+Gimbal_FW/Debug/
+Gimbal_FW/Release/
+
+# MATLAB / Simulink cache
+matlab/slprj/
+*.slxc
+*.asv
+
+# Python
+__pycache__/
+*.pyc
+
+# Office lock files
+~$*
+
+# Local-only (not published)
+CLAUDE.md
+.claude/
+WhatsApp Image*.jpeg
+# Report cover contains personal / advisor info
+rapor/Gimbal_Proje_Raporu.docx
+rapor/Gimbal_Proje_Raporu.pdf
