@@ -9,6 +9,32 @@ Final project for the *Advanced Microcontrollers* course, Mechatronics Engineeri
 
 > 🇹🇷 Turkish documentation: [README_TR.md](README_TR.md)
 
+<p align="center">
+  <img src="docs/images/side_view_motor.jpg" width="49%" alt="Side view, motor side">
+  <img src="docs/images/side_view_pot.jpg" width="49%" alt="Side view, potentiometer side">
+</p>
+
+## Balancing in action
+
+The base is tilted by hand while the cascaded controller keeps the platform level with respect to gravity.
+The animation is replayed from a real 100 Hz recording (`veri/20261129_214404_kaskad_bozucu.csv`);
+the dashed red line shows where the platform would be without control.
+
+![Balancing animation](docs/images/balance.gif)
+
+Regenerate it with `python araclar\denge_gif.py`.
+
+## The build
+
+<p align="center">
+  <img src="docs/images/top_view.jpg" width="45%" alt="Top view: IMU on the platform, motor, breadboard wiring, STM32 and TB6612">
+</p>
+
+Top view: IMU on the 3D-printed platform, geared motor (bottom), potentiometer (top end of the shaft),
+limit switches under the platform edges, STM32 + TB6612FNG + LM2596 and the breadboard wiring hub.
+
+### PC GUI
+
 ![GUI](rapor/sekiller/gui_ekran.png)
 
 ## Highlights
@@ -79,6 +105,7 @@ The model shows the ~10° gear/coupling backlash is the dominant limitation; rem
 | [`matlab/`](matlab) | Motor identification, Simulink model, simulations and figures |
 | [`veri/`](veri) | Recorded test data (CSV) and plots |
 | [`rapor/`](rapor) | Presentation, test results, problem log, figure and document generators |
+| [`docs/images/`](docs/images) | Photos of the build and the balancing animation used in this README |
 
 ### Firmware modules (`Gimbal_FW/Core/Src`)
 

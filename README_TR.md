@@ -15,6 +15,7 @@ STM32F103 ile, redüktörlü DC motor kullanarak platformu yere göre düz tutan
 
 | `gui/` | Python canlı grafik ve kontrol arayüzü. **`Arayuzu_Ac.bat`'a çift tıklayın.** |
 
+| `docs/images/` | Düzeneğin fotoğrafları ve denge animasyonu (`balance.gif`, `araclar/denge_gif.py` ile üretilir) |
 | `matlab/` | MATLAB/Simulink modeli: motor tanılama, `gimbal_model.slx`, simülasyonlar, `sekiller/`, `sonuclar.md` |
 
 ## Rapor ve sunumu yeniden üretmek
@@ -83,6 +84,7 @@ Diğer dosyaları CubeMX üretti (`adc.c`, `i2c.c`, `tim.c`, `usart.c`, `gpio.c`
 | `serial_read.ps1` | Seri porttan okur. |
 | `serial_send.ps1` | Karta bir komut gönderir ve cevabı okur. |
 | `kayit.ps1` | Zamanlanmış komutlarla test yapar, 100 Hz veriyi `veri/` klasörüne CSV olarak kaydeder. |
+| `denge_gif.py` | Bozucu kaydından denge animasyonu (GIF) üretir → `docs/images/balance.gif` |
 | `analiz.py` | CSV kaydından basamak cevabı ölçütlerini (yükselme, aşım, yerleşme) hesaplar ve grafik çizer. |
 
 Örnek:
